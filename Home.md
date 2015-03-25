@@ -1,6 +1,7 @@
-Welcome to the SisConcurso wiki!
-Business process image: https://www.dropbox.com/s/njqk6zgs10z3nmf/BPMN-Inscri%C3%A7%C3%A3o-imagem-1.0.png?dl=0
-Application code:
+Bem vindos ao SisConcurso!
+Imagem do modelo de processo de negócio: https://www.dropbox.com/s/njqk6zgs10z3nmf/BPMN-Inscri%C3%A7%C3%A3o-imagem-1.0.png?dl=0
+
+Código da aplicação no formato BPMN:
 
 <?xml version="1.0" encoding="UTF-8"?>
 <model:definitions xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:bonitaConnector="http://www.bonitasoft.org/studio/connector/definition/6.0" xmlns:dc="http://www.omg.org/spec/DD/20100524/DC" xmlns:di="http://www.omg.org/spec/BPMN/20100524/DI" xmlns:di_1="http://www.omg.org/spec/DD/20100524/DI" xmlns:java="http://jcp.org/en/jsr/detail?id=270" xmlns:model="http://www.omg.org/spec/BPMN/20100524/MODEL" xsi:schemaLocation="schemaLocation http://www.omg.org/spec/BPMN/20100524/MODEL schemas/BPMN20.xsd" exporter="BonitaSoft" exporterVersion="6.3.2" expressionLanguage="http://groovy.codehaus.org/" targetNamespace="http://bonitasoft.com/_S-RNULoKEeSMT97jFYSl6w">
